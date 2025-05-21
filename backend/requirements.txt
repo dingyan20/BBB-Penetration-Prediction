@@ -1,0 +1,5 @@
+Flask
+rdkit-pypi
+pandas
+torch==1.13.1
+torch-geometric==2.2.0
